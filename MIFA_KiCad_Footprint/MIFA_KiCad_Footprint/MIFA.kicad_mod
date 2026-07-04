@@ -1,0 +1,6 @@
+(module MIFA_Antenna (layer F.Cu) (tedit 5B30716F)
+  (fp_text reference ANT1 (at 0 0) (layer F.SilkS))
+  (fp_text value MIFA (at 0 -2.5) (layer F.Fab))
+  (fp_line (start -7 0) (end -7 10) (layer F.Cu))
+  ; Add more lines and arcs to complete the antenna shape
+)

@@ -1,0 +1,159 @@
+(footprint "MIFA_Antenna"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f6d701f0-ffec-4a76-ab84-73d647624c0c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "MIFA_Antenna"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "0fd20714-ce82-41ee-8319-1169440a3086")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b8b9627e-75cf-4d4e-9b89-6b397f868426")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "adce6a3a-ceb3-433e-acae-d573edd2f4a3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1e1a5580-151a-4c7b-984a-911d73d2df2c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -19.3 1.3)
+		(end -13.3 1.3)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(layer "F.Cu")
+		(uuid "8f32e34f-4624-493d-a2c1-cde59676c34f")
+	)
+	(fp_line
+		(start -19.3 3.3)
+		(end -19.3 5.3)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(layer "F.Cu")
+		(uuid "852e1661-6b78-4657-b3be-11a6ef21228d")
+	)
+	(fp_line
+		(start -19.3 5.3)
+		(end -13.3 5.3)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(layer "F.Cu")
+		(uuid "65856c70-fd4e-4882-8cc3-2c8060292f75")
+	)
+	(fp_line
+		(start -13.3 1.3)
+		(end -13.3 3.3)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(layer "F.Cu")
+		(uuid "a802bfde-31a6-4125-b96f-44fdb5f578eb")
+	)
+	(fp_line
+		(start -13.3 3.3)
+		(end -19.3 3.3)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(layer "F.Cu")
+		(uuid "5cdbbe12-2c9a-46e8-a0d2-cc2a1ba4a8fd")
+	)
+	(fp_line
+		(start -13.3 5.3)
+		(end -13.3 7.3)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(layer "F.Cu")
+		(uuid "60a363dc-b961-4f95-802a-6acadcd651de")
+	)
+	(fp_line
+		(start -13.3 7.3)
+		(end -19.3 7.3)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(layer "F.Cu")
+		(uuid "0c696161-dfda-4a1c-a20f-2c638dafd755")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "a4c1f23e-0501-41d5-abfc-c2aa0dfd8256")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "ANT" smd rect
+		(at -20.4 7.2)
+		(size 1.2 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "045cdc0f-d3c5-4c2c-a898-18d003636200")
+	)
+)

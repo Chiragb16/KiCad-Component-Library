@@ -1,0 +1,241 @@
+(footprint "SolderJumper-3_P2.0mm_Open_TrianglePad1.0x1.5mm_NumberLabels"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "SMD Solder Jumper, 1x1.5mm Triangular Pads, 0.3mm gap, open, labeled with numbers")
+	(tags "solder jumper open")
+	(property "Reference" "REF**"
+		(at 0.725 -1.775 0)
+		(layer "F.SilkS")
+		(uuid "2d314b6e-ade6-42c1-95d9-188f3956a345")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SolderJumper-3_P2.0mm_Open_TrianglePad1.0x1.5mm_NumberLabels"
+		(at 0.725 1.925 0)
+		(layer "F.Fab")
+		(uuid "fe722618-3ded-4dcd-b474-3a63c311d5d9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d5385f8d-ed5f-459a-8c4a-d2a2eddf8004")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d62e957a-424b-4f13-b616-b98059379450")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f3105958-531f-4720-8874-7915809b4c75")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(fp_line
+		(start -2.75 -1)
+		(end 2.75 -1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d2b3d2d7-3e39-4696-88a6-a8522504ac7c")
+	)
+	(fp_line
+		(start -2.75 0.95)
+		(end -2.75 -1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "01987b44-5d9c-4638-90e2-065d4cbc0f55")
+	)
+	(fp_line
+		(start 2.75 -1)
+		(end 2.75 0.95)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fc3588ce-078a-412c-9f97-64002ca9e863")
+	)
+	(fp_line
+		(start 2.75 0.95)
+		(end -2.75 0.95)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3e97b99d-c379-48d6-bc2d-d55efcff2f49")
+	)
+	(fp_line
+		(start -2.98 -1.27)
+		(end -2.98 1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "99cd3e9d-e4e2-423a-9876-09055b3f7896")
+	)
+	(fp_line
+		(start -2.98 -1.27)
+		(end 3 -1.27)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a1850e03-5581-4571-a1fa-296b8e0ff834")
+	)
+	(fp_line
+		(start 3 1.25)
+		(end -2.98 1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ac1d31f4-8333-4cc0-8ffc-932b9a5a4318")
+	)
+	(fp_line
+		(start 3 1.25)
+		(end 3 -1.27)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0c11a004-c1c3-46cb-9cf1-07f8d84b949f")
+	)
+	(fp_text user "3"
+		(at 3.4 0 0)
+		(layer "F.SilkS")
+		(uuid "370fd154-1d69-4da9-9a70-0b254c2f964f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "1"
+		(at -3.35 0 0)
+		(layer "F.SilkS")
+		(uuid "9235d090-e23e-4f44-816d-9019f4b2f494")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" smd rect
+		(at -1.2 0)
+		(size 1.5 1.5)
+		(layers "F.Mask")
+		(uuid "924472a8-bffd-4dfa-bc03-ed352990ca07")
+	)
+	(pad "" smd rect
+		(at 1.2 0)
+		(size 1.5 1.5)
+		(layers "F.Mask")
+		(uuid "dc9c9650-be61-490d-a2de-434c4c2c4a73")
+	)
+	(pad "1" smd custom
+		(at -2 0)
+		(size 0.3 0.3)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 2)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.5 -0.75) (xy 0.5 -0.75) (xy 1 0) (xy 0.5 0.75) (xy -0.5 0.75)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "5bffcfd3-c08b-4a68-83e2-5bc2631a3df9")
+	)
+	(pad "2" smd custom
+		(at 0 0)
+		(size 0.3 0.3)
+		(layers "F.Cu")
+		(zone_connect 2)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.2 -0.75) (xy 1.2 -0.75) (xy 0.7 0) (xy 1.2 0.75) (xy -1.2 0.75) (xy -0.7 0)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "d2fa3c3a-e76d-4042-94f9-623ec901493c")
+	)
+	(pad "3" smd custom
+		(at 2 0 180)
+		(size 0.3 0.3)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 2)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.5 -0.75) (xy 0.5 -0.75) (xy 1 0) (xy 0.5 0.75) (xy -0.5 0.75)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "4e4c0c8a-1358-473f-a758-d67ae8f9dd98")
+	)
+)

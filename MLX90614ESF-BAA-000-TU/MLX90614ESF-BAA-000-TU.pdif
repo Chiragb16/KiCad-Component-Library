@@ -1,0 +1,192 @@
+;Proteus Design Interchange Format
+
+(PDIF
+  (vendor "Labcenter Electronics")
+  (version 1 0)
+  (library
+    (part "MLX90614ESFBAA000TU"
+      (family "ANA")
+      (package "TO254P942H4254")
+      (description "single_pixel,_3V,_standard_acc.,_90deg_FOV")
+      (attribute "PKG_TYPE" "TO254P942H4254")
+      (attribute "MF" "Melexis")
+      (attribute "MAXIMUM_PACKAGE_HEIGHT" "4.25_mm")
+      (attribute "PACKAGE" "TO-39-4_Melexis")
+      (attribute "PRICE" "None")
+      (attribute "CHECK_PRICES" "https://www.snapeda.com/parts/MLX90614ESF-BAA-000-TU/Melexis/view-part/?ref=eda")
+      (attribute "STANDARD" "IPC_7351B")
+      (attribute "PARTREV" "13")
+      (attribute "SNAPEDA_LINK" "https://www.snapeda.com/parts/MLX90614ESF-BAA-000-TU/Melexis/view-part/?ref=snap")
+      (attribute "MP" "MLX90614ESF-BAA-000-TU")
+      (attribute "AVAILABILITY" "In_Stock")
+      (attribute "MANUFACTURER" "Melexis")
+      (gate
+        (swap 1)
+        (symbol "MLX90614ESFBAA000TU")
+        (pin "SCL/VZ" 1 (type IP))
+        (pin "SDA/PWM" 2 (type IO))
+        (pin "VDD" 3 (type PP))
+        (pin "VSS" 4 (type PP))
+      )
+    )
+    (symbol "MLX90614ESFBAA000TU"
+      (units THOU)
+      (graphic
+        (stroke 1)
+        (path (pt -400 200) (pt 400 200) (pt 400 -300) (pt -400 -300) (pt -400 200) (closed))
+      )
+      (terminal
+        (body (symbol "PIN_R0_U_L200") (pt -600.0 0.0) (rot 0) (mir 0) (visible true))
+        (name (pt 239.37 0.0) (rot 0) (just MIDDLE LEFT) (visible true))
+        (number (pt -39.37 0.0) (rot 0) (just MIDDLE LEFT) (visible true))
+      )
+      (terminal
+        (body (symbol "PIN_R0_U_L200") (pt -600.0 -100.0) (rot 0) (mir 0) (visible true))
+        (name (pt 239.37 0.0) (rot 0) (just MIDDLE LEFT) (visible true))
+        (number (pt -39.37 0.0) (rot 0) (just MIDDLE LEFT) (visible true))
+      )
+      (terminal
+        (body (symbol "PIN_R180_U_L200") (pt 600.0 100.0) (rot 0) (mir 0) (visible true))
+        (name (pt -239.37 0.0) (rot 0) (just MIDDLE RIGHT) (visible true))
+        (number (pt -39.37 0.0) (rot 0) (just MIDDLE RIGHT) (visible true))
+      )
+      (terminal
+        (body (symbol "PIN_R180_U_L200") (pt 600.0 -200.0) (rot 0) (mir 0) (visible true))
+        (name (pt -239.37 0.0) (rot 0) (just MIDDLE RIGHT) (visible true))
+        (number (pt -39.37 0.0) (rot 0) (just MIDDLE RIGHT) (visible true))
+      )
+    )
+    (symbol "PIN_R0_U_L200"
+      (units THOU)
+      (graphic
+        (stroke 6.5)
+        (path (pt 0.0 0.0) (pt 200.0 0.0))
+      )
+    )
+    (symbol "PIN_R180_U_L200"
+      (units THOU)
+      (graphic
+        (stroke 6.5)
+        (path (pt 0.0 0.0) (pt -200.0 0.0))
+      )
+    )
+    (package "TO254P942H4254"
+      (units THOU)
+      (layer TSLK
+        (graphic
+          (stroke 5.0)
+          (path (pt -137.6 115.31) (pt -165.43 143.15))
+        )
+        (graphic
+          (stroke 5.0)
+          (path (pt -165.43 143.15) (pt -143.15 165.43))
+        )
+        (graphic
+          (stroke 5.0)
+          (path (pt -143.15 165.43) (pt -115.31 137.6))
+        )
+        (graphic
+          (stroke 5.0)
+          (path
+            (arc (pt -115.31 137.6) (pt -179.12 -177.13) (pt 177.13 179.12) (start -349) (sweep 129))
+            (pt -137.6 115.31)
+          )
+        )
+        (graphic
+          (stroke 7.87)
+          (circle (pt -208.66 0) (pt -200.79 0))
+        )
+      )
+      (layer TASM
+        (graphic
+          (stroke 5.0)
+          (path (pt -137.6 115.31) (pt -165.43 143.15))
+        )
+        (graphic
+          (stroke 5.0)
+          (path (pt -165.43 143.15) (pt -143.15 165.43))
+        )
+        (graphic
+          (stroke 5.0)
+          (path (pt -143.15 165.43) (pt -115.31 137.6))
+        )
+        (graphic
+          (stroke 5.0)
+          (path
+            (arc (pt -115.31 137.6) (pt -179.12 -177.13) (pt 177.13 179.12) (start -349) (sweep 129))
+            (pt -137.6 115.31)
+          )
+        )
+        (graphic
+          (stroke 7.87)
+          (circle (pt -208.66 0) (pt -200.79 0))
+        )
+      )
+      (layer OCCA
+        (graphic
+          (stroke 1.97)
+          (path (pt -114.57 150.79) (pt -142.4 178.62))
+        )
+        (graphic
+          (stroke 1.97)
+          (path (pt -142.4 178.62) (pt -178.62 142.4))
+        )
+        (graphic
+          (stroke 1.97)
+          (path (pt -178.62 142.4) (pt -150.79 114.57))
+        )
+        (graphic
+          (stroke 1.97)
+          (path
+            (arc (pt -114.57 150.79) (pt -189.43 -189.72) (pt 189.72 189.43) (start -344) (sweep 127))
+            (pt -150.79 114.57)
+          )
+        )
+      )
+      (leg 1 (pt -100 0) (padstack 1))
+      (leg 2 (pt 0 -100) (padstack 2))
+      (leg 3 (pt 100 0) (padstack 3))
+      (leg 4 (pt 0 100) (padstack 4))
+      (padstack 1
+        (hole 27)
+        (plated true)
+        (pad (layer TCOP) (square 42.91))
+        (pad (layer INNER) (square 42.91))
+        (pad (layer BCOP) (square 42.91))
+        (pad (layer TRES) (square 46.85))
+        (pad (layer BRES) (square 46.85))
+      )
+      (padstack 2
+        (hole 27)
+        (plated true)
+        (pad (layer TCOP) (round 42.91))
+        (pad (layer INNER) (round 42.91))
+        (pad (layer BCOP) (round 42.91))
+        (pad (layer TRES) (round 46.85))
+        (pad (layer BRES) (round 46.85))
+      )
+      (padstack 3
+        (hole 27)
+        (plated true)
+        (pad (layer TCOP) (round 42.91))
+        (pad (layer INNER) (round 42.91))
+        (pad (layer BCOP) (round 42.91))
+        (pad (layer TRES) (round 46.85))
+        (pad (layer BRES) (round 46.85))
+      )
+      (padstack 4
+        (hole 27)
+        (plated true)
+        (pad (layer TCOP) (round 42.91))
+        (pad (layer INNER) (round 42.91))
+        (pad (layer BCOP) (round 42.91))
+        (pad (layer TRES) (round 46.85))
+        (pad (layer BRES) (round 46.85))
+      )
+      (model MLX90614ESF-BAA-000-TU.step
+        (euler 0 0 0)
+        (offset 0 0 0)
+      )
+    )
+  )
+)

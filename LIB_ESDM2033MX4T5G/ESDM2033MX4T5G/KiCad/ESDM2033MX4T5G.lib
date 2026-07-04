@@ -1,0 +1,27 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model ESDM2033MX4T5G
+#/18668544/1692316/2.50/2/2/TVS Diode (Bi-directional)
+DEF ESDM2033MX4T5G D 0 30 Y Y 1 F N
+F0 "D" 500 350 50 H V L BNN
+F1 "ESDM2033MX4T5G" 500 250 50 H V L BNN
+F2 "ESDM2033MX4T5G" 500 150 50 H I L BNN
+F3 "https://www.onsemi.com/download/data-sheet/pdf/esdm2033-d.pdf" 500 50 50 H I L BNN
+F4 "6.5V (Typ) Clamp 16A Ipp Tvs Diode Surface Mount 2-DFN (0.6x0.3) 55 to +150 C" 500 -50 50 H I L BNN "Description"
+F5 "0.225" 500 -150 50 H I L BNN "Height"
+F6 "863-ESDM2033MX4T5G" 500 -250 50 H I L BNN "Mouser Part Number"
+F7 "https://www.mouser.co.uk/ProductDetail/onsemi/ESDM2033MX4T5G?qs=GedFDFLaBXHln%252B6Ohv%2FPMg%3D%3D" 500 -350 50 H I L BNN "Mouser Price/Stock"
+F8 "onsemi" 500 -450 50 H I L BNN "Manufacturer_Name"
+F9 "ESDM2033MX4T5G" 500 -550 50 H I L BNN "Manufacturer_Part_Number"
+DRAW
+X ~ 1 0 0 200 R 50 50 0 0 P
+X ~ 2 800 0 200 L 50 50 0 0 P
+P 4 0 1 6 400 0 200 -100 200 100 400 0 N
+P 4 0 1 6 400 0 600 -100 600 100 400 0 N
+P 2 0 1 6 400 -80 400 80 N
+P 2 0 1 6 360 100 400 80 N
+P 2 0 1 6 400 -80 440 -100 N
+ENDDRAW
+ENDDEF
+#
+#End Library

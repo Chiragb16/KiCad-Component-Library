@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP PMV50EPEAR
+D MOSFET PMV50EPEA/TO-236AB/REEL 7" Q3/
+K
+F https://assets.nexperia.com/documents/data-sheet/PMV50EPEA.pdf
+$ENDCMP
+#
+#End Doc Library

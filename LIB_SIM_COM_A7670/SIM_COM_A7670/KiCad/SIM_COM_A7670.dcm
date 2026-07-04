@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SIM_COM_A7670
+D A7670 Series Hardware Design
+K
+F http://nostris.ee/pdf/A7670%20Series%20Hardware%20Design_V1.00.pdf
+$ENDCMP
+#
+#End Doc Library

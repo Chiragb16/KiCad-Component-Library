@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP VGSOT03C-HG3-08
+D Two-line unidirectional ESD protection diode  Common anode  Can be used as bidirectional protection diode  ESD immunity acc. IEC 61000-4-2 and ISO 10605 +/- 30 kV contact discharge +/- 30 kV air discharge  ESD capability according to AEC-Q101: human body model: class H3B: > 8 kV  e3 - Sn  AEC-Q101 qualified available
+K
+F https://www.vishay.com/docs/86325/vgsot03c-vgsot36c.pdf
+$ENDCMP
+#
+#End Doc Library

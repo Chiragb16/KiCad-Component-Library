@@ -1,0 +1,110 @@
+(footprint "MP34DT05"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "472b0771-fe27-481d-802f-b8fa73d2b2c8")
+		(effects
+			(font
+				(size 0.787402 0.787402)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MP34DT05"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "00f835ea-9dff-496f-a24c-a7ecd9bea179")
+		(effects
+			(font
+				(size 0.787402 0.787402)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "48e65916-f0ad-4184-bafb-8c61ec84b8b1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "71f9d54b-11e8-438f-afa7-b55f545f9f36")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "CLK" smd rect
+		(at -0.45 -0.675)
+		(size 0.4 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "7b4e5745-2cec-4c8c-819e-c53b1f1819f2")
+	)
+	(pad "DOUT" smd rect
+		(at -0.45 0.675)
+		(size 0.4 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "6cb772f7-0262-4bff-a7f1-af8d609300b3")
+	)
+	(pad "GND" smd rect
+		(at -1.225 0)
+		(size 0.35 2.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "9e84247d-3064-4966-acfa-96f0fff7316a")
+	)
+	(pad "GND1" smd rect
+		(at 1.225 0)
+		(size 0.35 2.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "47cdabaa-3ef1-42b6-8d69-2fd9bf813a3b")
+	)
+	(pad "GND2" smd rect
+		(at 0 -1.725)
+		(size 1.3 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "47f1457a-c70b-4f7e-9323-f0459441a679")
+	)
+	(pad "GND3" smd rect
+		(at 0 1.725)
+		(size 1.3 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "9013ab10-e8a6-447e-9d03-96a0c5d7ab0d")
+	)
+	(pad "LR" smd rect
+		(at 0.45 -0.675)
+		(size 0.4 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "f928d8fe-8012-4214-80af-ad6d940122ae")
+	)
+	(pad "VDD" smd rect
+		(at 0.45 0.675)
+		(size 0.4 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "79dfe894-8531-45c9-b06e-a71999ed5a80")
+	)
+	(embedded_fonts no)
+)

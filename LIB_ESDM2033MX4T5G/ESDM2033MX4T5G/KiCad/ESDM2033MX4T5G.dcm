@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ESDM2033MX4T5G
+D 6.5V (Typ) Clamp 16A Ipp Tvs Diode Surface Mount 2-DFN (0.6x0.3) 55 to +150 C
+K
+F https://www.onsemi.com/download/data-sheet/pdf/esdm2033-d.pdf
+$ENDCMP
+#
+#End Doc Library
